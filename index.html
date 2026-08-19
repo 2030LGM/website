@@ -24,7 +24,7 @@
      cropping. Until you set a real file, a text-based WG
      monogram is shown instead so the page still looks complete.
 
-  2. SOCIAL — find "SOCIAL" and drop in your real WhatsApp,
+  2. SOCIAL — find "SOCIAL" and drop in your real Discord,
      Instagram, and X/Twitter links.
 
   3. VIDEOS — find "REEL_CATEGORIES" and add your own YouTube
@@ -688,7 +688,7 @@
   }
   .social-chip svg{ width:18px; height:18px; flex-shrink:0; }
 
-  .social-chip.wa:hover{ border-color:var(--neon-green); color:var(--neon-green); box-shadow:0 0 18px rgba(77,255,106,0.25); }
+  .social-chip.dc:hover{ border-color:var(--neon-green); color:var(--neon-green); box-shadow:0 0 18px rgba(77,255,106,0.25); }
   .social-chip.ig:hover{ border-color:var(--neon-pink); color:var(--neon-pink); box-shadow:0 0 18px rgba(255,47,208,0.25); }
   .social-chip.tw:hover{ border-color:var(--neon-cyan); color:var(--neon-cyan); box-shadow:0 0 18px rgba(41,224,255,0.25); }
 
@@ -719,7 +719,7 @@
 
   .float-option svg{ width:22px; height:22px; }
 
-  .float-option.wa{ background:var(--neon-green); color:#050509; box-shadow:0 0 18px rgba(77,255,106,0.5); }
+  .float-option.dc{ background:var(--neon-green); color:#050509; box-shadow:0 0 18px rgba(77,255,106,0.5); }
   .float-option.ig{ background:var(--neon-pink); color:#050509; box-shadow:0 0 18px rgba(255,47,208,0.5); }
 
   .float-option:hover{ transform:translateY(0) scale(1.1); }
@@ -728,7 +728,7 @@
     opacity:1; transform:translateY(0) scale(1); pointer-events:auto;
   }
   .float-contact.open .float-option.ig{ transition-delay:0.03s; }
-  .float-contact.open .float-option.wa{ transition-delay:0.08s; }
+  .float-contact.open .float-option.dc{ transition-delay:0.08s; }
 
   .float-main{
     width:56px; height:56px; border-radius:50%; border:0; cursor:pointer;
@@ -855,12 +855,12 @@
   <div class="footer-inner">
     <div class="footer-cta">
       <h2>Got footage that needs a cut?</h2>
-      <p>Send a message on WhatsApp or Instagram — that's where I'm fastest to reply.</p>
+      <p>Send a message on Discord or Instagram — that's where I'm fastest to reply.</p>
 
       <div class="social-row">
-        <a class="social-chip wa" id="waLink" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.87.5 3.62 1.38 5.13L2 22l4.99-1.31A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2z" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 8.7c.15-.5.6-.8 1-.8h.7c.3 0 .55.2.65.5l.6 1.7c.1.3 0 .6-.2.8l-.6.6c.4.9 1.2 1.7 2.1 2.1l.6-.6c.2-.2.5-.3.8-.2l1.7.6c.3.1.5.35.5.65v.7c0 .4-.3.85-.8 1-1.9.55-4.9-.6-6.6-2.3-1.7-1.7-2.85-4.7-2.3-6.6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
-          WhatsApp
+        <a class="social-chip dc" id="dcLink" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M19.27 5.33A17.8 17.8 0 0015 4.03a.07.07 0 00-.07.03c-.18.32-.38.74-.52 1.07a16.5 16.5 0 00-4.82 0c-.14-.34-.35-.75-.53-1.07a.07.07 0 00-.07-.03 17.7 17.7 0 00-4.27 1.3.06.06 0 00-.03.02C1.85 8.5 1.13 11.58 1.46 14.62a.07.07 0 00.03.05 17.9 17.9 0 005.4 2.72.07.07 0 00.08-.03c.42-.57.79-1.18 1.1-1.81a.07.07 0 00-.04-.1c-.59-.22-1.15-.49-1.68-.8a.07.07 0 010-.12c.11-.08.23-.17.34-.26a.07.07 0 01.07-.01c3.53 1.6 7.35 1.6 10.84 0a.07.07 0 01.07.01c.11.09.22.18.34.26a.07.07 0 010 .12c-.54.31-1.1.58-1.69.8a.07.07 0 00-.04.1c.32.63.69 1.24 1.1 1.81a.07.07 0 00.08.03 17.85 17.85 0 005.41-2.72.07.07 0 00.03-.05c.4-3.53-.67-6.58-2.83-9.27a.06.06 0 00-.03-.02zM8.68 12.75c-1.06 0-1.93-.97-1.93-2.16 0-1.19.85-2.16 1.93-2.16 1.09 0 1.95.98 1.93 2.16 0 1.19-.85 2.16-1.93 2.16zm6.65 0c-1.06 0-1.93-.97-1.93-2.16 0-1.19.85-2.16 1.93-2.16 1.09 0 1.95.98 1.93 2.16 0 1.19-.84 2.16-1.93 2.16z" fill="currentColor"/></svg>
+          Discord
         </a>
         <a class="social-chip ig" id="igLink" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
@@ -890,8 +890,8 @@
     <a class="float-option ig" id="floatIg" target="_blank" rel="noopener" aria-label="Message on Instagram">
       <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
     </a>
-    <a class="float-option wa" id="floatWa" target="_blank" rel="noopener" aria-label="Message on WhatsApp">
-      <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.87.5 3.62 1.38 5.13L2 22l4.99-1.31A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2z" fill="currentColor"/><path d="M8.5 8.7c.15-.5.6-.8 1-.8h.7c.3 0 .55.2.65.5l.6 1.7c.1.3 0 .6-.2.8l-.6.6c.4.9 1.2 1.7 2.1 2.1l.6-.6c.2-.2.5-.3.8-.2l1.7.6c.3.1.5.35.5.65v.7c0 .4-.3.85-.8 1-1.9.55-4.9-.6-6.6-2.3-1.7-1.7-2.85-4.7-2.3-6.6z" fill="#050509"/></svg>
+    <a class="float-option dc" id="floatDc" target="_blank" rel="noopener" aria-label="Message on Discord">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M19.27 5.33A17.8 17.8 0 0015 4.03a.07.07 0 00-.07.03c-.18.32-.38.74-.52 1.07a16.5 16.5 0 00-4.82 0c-.14-.34-.35-.75-.53-1.07a.07.07 0 00-.07-.03 17.7 17.7 0 00-4.27 1.3.06.06 0 00-.03.02C1.85 8.5 1.13 11.58 1.46 14.62a.07.07 0 00.03.05 17.9 17.9 0 005.4 2.72.07.07 0 00.08-.03c.42-.57.79-1.18 1.1-1.81a.07.07 0 00-.04-.1c-.59-.22-1.15-.49-1.68-.8a.07.07 0 010-.12c.11-.08.23-.17.34-.26a.07.07 0 01.07-.01c3.53 1.6 7.35 1.6 10.84 0a.07.07 0 01.07.01c.11.09.22.18.34.26a.07.07 0 010 .12c-.54.31-1.1.58-1.69.8a.07.07 0 00-.04.1c.32.63.69 1.24 1.1 1.81a.07.07 0 00.08.03 17.85 17.85 0 005.41-2.72.07.07 0 00.03-.05c.4-3.53-.67-6.58-2.83-9.27a.06.06 0 00-.03-.02zM8.68 12.75c-1.06 0-1.93-.97-1.93-2.16 0-1.19.85-2.16 1.93-2.16 1.09 0 1.95.98 1.93 2.16 0 1.19-.85 2.16-1.93 2.16zm6.65 0c-1.06 0-1.93-.97-1.93-2.16 0-1.19.85-2.16 1.93-2.16 1.09 0 1.95.98 1.93 2.16 0 1.19-.84 2.16-1.93 2.16z" fill="#050509"/></svg>
     </a>
   </div>
   <button class="float-main" id="floatMain" aria-label="Contact options" aria-expanded="false">
@@ -910,7 +910,7 @@ const LOGO_SRC = "logo.jpg"; // e.g. "logo.png" — place the file next to this 
    2. YOUR LINKS
    ============================================================ */
 const SOCIAL = {
-  whatsapp: "https://api.whatsapp.com/send/?phone=919727900877&text&type=phone_number&app_absent=0",
+  discord: "https://discord.gg/2yErunUtmk", // replace with your Discord invite or profile link
   instagram: "https://www.instagram.com/abhigzz.fx/",
   twitter: "https://x.com/abhiii2103"
 };
@@ -968,14 +968,14 @@ if (LOGO_SRC) {
   };
 }
 
-document.getElementById("waLink").href = SOCIAL.whatsapp;
+document.getElementById("dcLink").href = SOCIAL.discord;
 document.getElementById("igLink").href = SOCIAL.instagram;
 document.getElementById("twLink").href = SOCIAL.twitter;
-document.getElementById("floatWa").href = SOCIAL.whatsapp;
+document.getElementById("floatDc").href = SOCIAL.discord;
 document.getElementById("floatIg").href = SOCIAL.instagram;
 document.getElementById("year").textContent = new Date().getFullYear();
 
-/* Floating contact widget: tap the main button to reveal WhatsApp / Instagram */
+/* Floating contact widget: tap the main button to reveal Discord / Instagram */
 (function () {
   const wrap = document.getElementById("floatContact");
   const mainBtn = document.getElementById("floatMain");
